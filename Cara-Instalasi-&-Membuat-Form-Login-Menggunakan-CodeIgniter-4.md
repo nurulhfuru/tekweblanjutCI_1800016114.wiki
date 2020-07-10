@@ -4,9 +4,17 @@
 
    1. Buka https://github.com/CodeIgniter4/framework/releases/latest untuk mendownload CI, jika sudah extract file ke folder xampp/htdocs, kemudian ubah 
       nama foldernya menjadi login atau sesuai dengan nama yang diinginkan.
+
+      ![1 extract folder dan rename menjadi login](https://user-images.githubusercontent.com/62320918/87151828-7ee30180-c2ef-11ea-981b-f12f20ac5b68.JPG)
+
    2. Buka cmd, arahkan ke lokasi folder login yang sebelumnya telah dibuat kemudian masukkan perintah c:\xampp\php\php spark serve untuk memastikan 
       bahwa CI berhasil diinstal.
+
+      ![2 buka cmd spark serve utk pstikan tlh trinstal](https://user-images.githubusercontent.com/62320918/87151836-81455b80-c2ef-11ea-8691-8175d1d5e423.JPG)
+
    3. Kemudian buka browser masukkan http://localhost:8080, maka tampilannya seperti berikut.
+
+      ![3 buka localhost maka tmpilan sbb](https://user-images.githubusercontent.com/62320918/87151841-82768880-c2ef-11ea-92f4-66f8fa919819.JPG)
 
 ****B. Membuat Login Form****
 
