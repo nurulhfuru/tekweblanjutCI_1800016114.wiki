@@ -68,23 +68,28 @@
 
       ![9 isi db dengan yg diinginnkan](https://user-images.githubusercontent.com/62320918/87152574-e9487180-c2f0-11ea-97fe-16d1d2192dd8.JPG)
 
-  13. Tambahkan kode berikut pada user_form.php, agar ketika user salah memasukkan password akan kembali lagi ke halaman login tersebut.
+  11. Tambahkan kode berikut pada user_form.php, agar ketika user salah memasukkan password akan kembali lagi ke halaman login tersebut dan muncul 
+      peringatan bahwa email/password salah.
 
       ![12 utk atur agar jika pass salah pd user form](https://user-images.githubusercontent.com/62320918/87152634-08470380-c2f1-11ea-8b81-ef73235a0c14.JPG)
 
-  14. Dan tambahkan kode berikut pada Login.php.
+  12. Dan tambahkan kode berikut pada Login.php.
 
       ![13 dan tambahkan ini pd login pp](https://user-images.githubusercontent.com/62320918/87152640-09783080-c2f1-11ea-9054-6e22b58a4a5f.JPG)
 
-  15. Tambahkan kode berikut pada Login.php agar jika button Logout pada halaman user di klik akan kembali ke halaman login.
+  13. Jika password yang dimasukkan salah maka akan muncul seperti berikut.
+
+      ![pass salah](https://user-images.githubusercontent.com/62320918/87155668-53174a00-c2f6-11ea-9fc7-d05faf978fe9.JPG)
+
+  14. Tambahkan kode berikut pada Login.php agar jika button Logout pada halaman user di klik akan kembali ke halaman login.
 
       ![logout](https://user-images.githubusercontent.com/62320918/87152684-214fb480-c2f1-11ea-9c1d-a0e3acf4ae78.JPG)
 
-  11. Setelah itu buka http://localhost:8080/login, masukkan email dan password sesuai dengan yang ada pada database. Kemudian Submit.
+  15. Setelah itu buka http://localhost:8080/login, masukkan email dan password sesuai dengan yang ada pada database. Kemudian Submit.
 
       ![10 masukkan nama email](https://user-images.githubusercontent.com/62320918/87152855-6b389a80-c2f1-11ea-83e1-3471d4894ed8.JPG)
 
-  12. Jika berhasil login maka tampilan dari halaman user seperti berikut. Tulisan pada halaman user dapat diganti sesuai dengan yang diinginkan pada 
+  16. Jika berhasil login maka tampilan dari halaman user seperti berikut. Tulisan pada halaman user dapat diganti sesuai dengan yang diinginkan pada 
       file user_dashboard.php.
 
       ![11 mka sbb, dapat ganti tulisan sesuai yg diinginkan](https://user-images.githubusercontent.com/62320918/87152862-6d9af480-c2f1-11ea-8ada-55aac07ecc27.JPG)
