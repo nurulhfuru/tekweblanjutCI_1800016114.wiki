@@ -3,21 +3,45 @@
 A. Instalasi CodeIgniter 4
 
    1. Buka https://github.com/CodeIgniter4/framework/releases/latest untuk mendownload CI, jika sudah extract file ke folder xampp/htdocs, kemudian ubah 
-      nama foldernya menjadi login.
+      nama foldernya menjadi login atau sesuai dengan nama yang diinginkan.
    2. Buka cmd, arahkan ke lokasi folder login yang sebelumnya telah dibuat kemudian masukkan perintah c:\xampp\php\php spark serve untuk memastikan 
       bahwa CI berhasil diinstal.
    3. Kemudian buka browser masukkan http://localhost:8080, maka tampilannya seperti berikut.
 
 B. Membuat Login Form
 
-   1. Buka http://localhost/phpmyadmin/ untuk membuat database yang nantinya akan dihubungkan ke CI. Buat DB dengan nama tekweblanjut atau sesuai dengan nama yang diinginkan. Lalu buat tabel dengan nama tb_user. Buat kolom id_user, id_nama, id_username, dan id_password. Sebelumnya jangan lupa untuk menyalakan xampp (MySQL & Apache).
-   2. Buka text editor (Notepad++/Visual Studio Code) dan drag folder login ke dalamnya. Kemudian buka folder app/Config/Database.php, ubah seperti berikut.
-   3. Pada bagian Models pada folder app klik kanan>new file dan beri nama M_user.php dan masukkan kode seperti berikut.
-   4. Kemudian pada Controllers klik kanan>new file dan beri nama Login.php, copas strukturnya dari file Home.php dan tambahkan kode.
-   5. Pada bagian View, klik kanan>new file dan beri nama user_form.php. Untuk templatenya dapat menggunakan Starter template pada bootstrap https://getbootstrap.com/docs/4.5/getting-started/introduction/ lalu copy dan paste pada file user_form.php.
-   6. Buka bootstrap lagi dan search Form kemudian copy kode pertama dan paste pada user_form.php seperti berikut.
-   7. Untuk merapikan maka ubah dan tambahkan kode seperti berikut
-   8. 
+   1. Buka http://localhost/phpmyadmin/ untuk membuat database yang nantinya akan dihubungkan ke CI. Buat DB dengan nama tekweblanjut atau sesuai dengan 
+      nama yang diinginkan. Lalu buat tabel dengan nama tb_user. Buat kolom id_user, id_nama, id_username, dan id_password. Sebelumnya jangan lupa untuk 
+      menyalakan XAMPP (MySQL & Apache).
+
+
+
+   2. Buka text editor (Notepad++/Visual Studio Code) dan drag folder login ke dalamnya. Jika menggunakan Visual Studio Code, install plugin PHP 
+      Intelephense.
+
+
+
+   3. Kemudian buka folder app/Config/Database.php, ubah seperti berikut.
+
+
+
+   4. Pada bagian Models pada folder app klik kanan>new file dan beri nama M_user.php dan masukkan kode seperti berikut.
+
+   5. Pada bagian Views, klik kanan>new file dan beri nama user_form.php untuk membuat halaman login. Untuk templatenya dapat menggunakan Starter 
+      template pada bootstrap https://getbootstrap.com/docs/4.5/getting-started/introduction/ lalu copy dan paste pada file user_form.php. 
+
+   6. Kemudian pada Controllers klik kanan>new file dan beri nama Login.php, copas strukturnya dari file Home.php dan tambahkan kode.
+   7. Buka http://localhost:8080/login, maka tampilan dari form login seperti berikut.
+   8. Setelah itu, pada bagian Views buat file baru dan beri nama user_dashboard untuk membuat halaman user ketika telah berhasil melakukan login. Untuk 
+      kode dapat copy dari Bootstrap kemudian search jumbotron, copy dan paste di file user_dashboard.
+   9. Buat file User.php pada Controllers, masukkan kode sebagai berikut.
+  10. Kemudian ke MySQL untuk mengisi data sesuai yang diinginkan.
+
+  13. Tambahkan kode berikut pada user_form.php, agar ketika user salah memasukkan password akan kembali lagi ke halaman login tersebut.
+  14. Dan tambahkan kode berikut pada Login.php.
+  15. Tambahkan kode berikut pada Login.php agar jika button Logout pada halaman user di klik akan kembali ke halaman login.
+  11. Setelah itu buka http://localhost:8080/login, masukkan email dan password sesuai dengan yang ada pada database. Kemudian Submit.
+  12. Jika berhasil login maka tampilan dari halaman user seperti berikut.
 
 
 
