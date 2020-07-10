@@ -77,7 +77,7 @@
 
       ![13 dan tambahkan ini pd login pp](https://user-images.githubusercontent.com/62320918/87152640-09783080-c2f1-11ea-9054-6e22b58a4a5f.JPG)
 
-  13. Jika password yang dimasukkan salah maka akan muncul seperti berikut.
+  13. Jika email/password yang dimasukkan salah maka akan muncul seperti berikut.
 
       ![pass salah](https://user-images.githubusercontent.com/62320918/87155668-53174a00-c2f6-11ea-9fc7-d05faf978fe9.JPG)
 
