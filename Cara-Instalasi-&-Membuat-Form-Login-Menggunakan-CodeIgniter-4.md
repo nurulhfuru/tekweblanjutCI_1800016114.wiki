@@ -1,6 +1,6 @@
     CodeIgniter (CI) adalah framework untuk membangun aplikasi web menggunakan PHP. Tujuan framework CI yaitu agar pengembangan proyek aplikasi lebih cepat daripada menulis kode dari awal, dengan cara menyediakan serangkaian pustaka (library) biasa dibutuhkan, serta antarmuka yang sederhana dan struktur logis untuk mengakses pustaka. CI memungkinkan pengembang fokus pada proyek dengan meminimalkan penulisan kode yang diperlukan. Berikut ini merupakan cara/langkah-langkah dalam menginstal dan membuat login form dengan CI 4.
 
-A. Instalasi CodeIgniter 4
+****A. Instalasi CodeIgniter 4****
 
    1. Buka https://github.com/CodeIgniter4/framework/releases/latest untuk mendownload CI, jika sudah extract file ke folder xampp/htdocs, kemudian ubah 
       nama foldernya menjadi login atau sesuai dengan nama yang diinginkan.
@@ -8,7 +8,7 @@ A. Instalasi CodeIgniter 4
       bahwa CI berhasil diinstal.
    3. Kemudian buka browser masukkan http://localhost:8080, maka tampilannya seperti berikut.
 
-B. Membuat Login Form
+****B. Membuat Login Form****
 
    1. Buka http://localhost/phpmyadmin/ untuk membuat database yang nantinya akan dihubungkan ke CI. Buat DB dengan nama tekweblanjut atau sesuai dengan 
       nama yang diinginkan. Lalu buat tabel dengan nama tb_user. Buat kolom id_user, id_nama, id_username, dan id_password. Sebelumnya jangan lupa untuk 
